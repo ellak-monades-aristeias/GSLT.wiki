@@ -16,9 +16,9 @@ Funded by Μονάδες Αριστείας Ανοιχτού Λογισμικο�
 
 4. [Καταγραφή απαιτήσεων χρήστη](https://github.com/ellak-monades-aristeias/GSLT/wiki/4.-%CE%9A%CE%B1%CF%84%CE%B1%CE%B3%CF%81%CE%B1%CF%86%CE%AE-%CE%B1%CF%80%CE%B1%CE%B9%CF%84%CE%AE%CF%83%CE%B5%CF%89%CE%BD-%CF%87%CF%81%CE%AE%CF%83%CF%84%CE%B7)
 
-[5. Καταγραφή των γραμμάτων της ελληνικής νοηματικής γλώσσας σε ψηφιακό υλικό(βίντεο, φωτογραφίες)](https://github.com/ellak-monades-aristeias/GSLT/wiki/%CE%9A%CE%B1%CF%84%CE%B1%CE%B3%CF%81%CE%B1%CF%86%CE%AE-%CF%84%CF%89%CE%BD-%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%AC%CF%84%CF%89%CE%BD-%CF%84%CE%B7%CF%82-%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CE%AE%CF%82-%CE%BD%CE%BF%CE%B7%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CE%AE%CF%82-%CE%B3%CE%BB%CF%8E%CF%83%CF%83%CE%B1%CF%82-%CF%83%CE%B5-%CF%88%CE%B7%CF%86%CE%B9%CE%B1%CE%BA%CF%8C-%CF%85%CE%BB%CE%B9%CE%BA%CF%8C(%CE%B2%CE%AF%CE%BD%CF%84%CE%B5%CE%BF,-%CF%86%CF%89%CF%84%CE%BF%CE%B3%CF%81%CE%B1%CF%86%CE%AF%CE%B5%CF%82))
+5. [Καταγραφή των γραμμάτων της ελληνικής νοηματικής γλώσσας σε ψηφιακό υλικό](https://github.com/ellak-monades-aristeias/GSLT/wiki/5.-%CE%9A%CE%B1%CF%84%CE%B1%CE%B3%CF%81%CE%B1%CF%86%CE%AE-%CF%84%CF%89%CE%BD-%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%AC%CF%84%CF%89%CE%BD-%CF%84%CE%B7%CF%82-%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CE%AE%CF%82-%CE%BD%CE%BF%CE%B7%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CE%AE%CF%82-%CE%B3%CE%BB%CF%8E%CF%83%CF%83%CE%B1%CF%82-%CF%83%CE%B5-%CF%88%CE%B7%CF%86%CE%B9%CE%B1%CE%BA%CF%8C-%CF%85%CE%BB%CE%B9%CE%BA%CF%8C)
 
-[6. Υλοποίηση](https://github.com/ellak-monades-aristeias/GSLT/wiki/%CE%A5%CE%BB%CE%BF%CF%80%CE%BF%CE%AF%CE%B7%CF%83%CE%B7)
+6. [Υλοποίηση](https://github.com/ellak-monades-aristeias/GSLT/wiki/6.-%CE%A5%CE%BB%CE%BF%CF%80%CE%BF%CE%AF%CE%B7%CF%83%CE%B7)
 
-[7. Απαιτήσεις εργαλείων υλοποίησης ](https://github.com/ellak-monades-aristeias/GSLT/wiki/%CE%91%CF%80%CE%B1%CE%B9%CF%84%CE%AE%CF%83%CE%B5%CE%B9%CF%82-%CE%B5%CF%81%CE%B3%CE%B1%CE%BB%CE%B5%CE%AF%CF%89%CE%BD-%CF%85%CE%BB%CE%BF%CF%80%CE%BF%CE%AF%CE%B7%CF%83%CE%B7%CF%82)
+7. [Απαιτήσεις εργαλείων υλοποίησης](https://github.com/ellak-monades-aristeias/GSLT/wiki/7.-%CE%91%CF%80%CE%B1%CE%B9%CF%84%CE%AE%CF%83%CE%B5%CE%B9%CF%82-%CE%B5%CF%81%CE%B3%CE%B1%CE%BB%CE%B5%CE%AF%CF%89%CE%BD-%CF%85%CE%BB%CE%BF%CF%80%CE%BF%CE%AF%CE%B7%CF%83%CE%B7%CF%82)
 
