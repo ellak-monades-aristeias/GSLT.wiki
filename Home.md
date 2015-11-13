@@ -6,7 +6,7 @@ Project Acronym: **GSLT**
 
 Deliverable: User requirements
 
-Funded by Μονάδες Αριστείας Ανοιχτού Λογισμικού (ma.ellak.gr)
+
 
 1. [Περίληψη](https://github.com/ellak-monades-aristeias/GSLT/wiki/1.-%CE%A0%CE%B5%CF%81%CE%AF%CE%BB%CE%B7%CF%88%CE%B7)
 
